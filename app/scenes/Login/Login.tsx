@@ -16,7 +16,7 @@ import ButtonLarge from "~/components/ButtonLarge";
 import ChangeLanguage from "~/components/ChangeLanguage";
 import Flex from "~/components/Flex";
 import Heading from "~/components/Heading";
-import OutlineIcon from "~/components/Icons/OutlineIcon";
+import ViphapIcon from "~/components/Icons/OutlineIcon";
 import Input from "~/components/Input";
 import LoadingIndicator from "~/components/LoadingIndicator";
 import { OneTimePasswordInput } from "~/components/OneTimePasswordInput";
@@ -188,7 +188,7 @@ function Login({ children, onBack }: Props) {
               pattern="^[a-z\d-]+$"
               required
             >
-              <Domain>.getoutline.com</Domain>
+              <Domain>.viphap.com</Domain>
             </Input>
           </Flex>
           <ButtonLarge type="submit" fullwidth>
@@ -295,7 +295,7 @@ function Login({ children, onBack }: Props) {
           {config.logo && !isCreate ? (
             <TeamLogo size={AvatarSize.XXLarge} src={config.logo} />
           ) : (
-            <OutlineIcon size={AvatarSize.XXLarge} />
+            <ViphapIcon size={AvatarSize.XXLarge} />
           )}
         </Logo>
         {isCreate ? (
