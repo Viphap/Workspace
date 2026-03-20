@@ -94,7 +94,7 @@ export default () =>
         },
         manifest: {
           name: "Viphap Workspace",
-          short_name: "Viphap",
+          short_name: "Viphap Workspace",
           theme_color: "#fff",
           background_color: "#fff",
           start_url: "/",
