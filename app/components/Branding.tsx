@@ -2,7 +2,7 @@ import * as React from "react";
 import styled from "styled-components";
 import { depths, s } from "@shared/styles";
 import env from "~/env";
-import OutlineIcon from "./Icons/OutlineIcon";
+import ViphapIcon from "./Icons/OutlineIcon";
 
 type Props = {
   href?: string;
@@ -11,7 +11,7 @@ type Props = {
 function Branding({ href = env.URL }: Props) {
   return (
     <Link href={href} target="_blank">
-      <OutlineIcon size={20} />
+      <ViphapIcon size={20} />
       &nbsp;{env.APP_NAME}
     </Link>
   );
@@ -28,10 +28,6 @@ const Link = styled.a`
   color: ${s("text")};
   display: flex;
   align-items: center;
-
-  svg {
-    fill: ${s("text")};
-  }
 
   z-index: ${depths.sidebar + 1};
   background: ${s("sidebarBackground")};
