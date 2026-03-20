@@ -106,41 +106,41 @@ export default () =>
           // pixel-perfection, provide icons in increments of 48dp.
           icons: [
             {
-              src: "/images/icon-192.png",
+              src: "/images/logo-viphap.png",
               sizes: "192x192",
               type: "image/png",
             },
             {
-              src: "/images/icon-512.png",
+              src: "/images/logo-viphap.png",
               sizes: "512x512",
               type: "image/png",
             },
             {
-              src: "/images/icon-maskable-192.png",
+              src: "/images/logo-viphap.png",
               sizes: "192x192",
               type: "image/png",
               purpose: "maskable",
             },
             {
-              src: "/images/icon-maskable-512.png",
+              src: "/images/logo-viphap.png",
               sizes: "512x512",
               type: "image/png",
               purpose: "maskable",
             },
             {
-              src: "/images/icon-maskable-1024.png",
+              src: "/images/logo-viphap.png",
               sizes: "1024x1024",
               type: "image/png",
               purpose: "maskable",
             },
             {
-              src: "/images/icon-monochrome-512.png",
+              src: "/images/logo-viphap.png",
               sizes: "512x512",
               type: "image/png",
               purpose: "monochrome",
             },
             {
-              src: "/images/icon-monochrome-1024.png",
+              src: "/images/logo-viphap.png",
               sizes: "1024x1024",
               type: "image/png",
               purpose: "monochrome",

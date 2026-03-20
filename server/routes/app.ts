@@ -91,7 +91,7 @@ export const renderApp = async (
     description = "A modern team knowledge base for your internal documentation, product specs, support answers, meeting notes, onboarding, &amp; more…",
     canonical = "",
     content = "",
-    shortcutIcon = `${env.CDN_URL || ""}/images/favicon-32.png`,
+    shortcutIcon = `${env.CDN_URL || ""}/images/logo-viphap.png`,
     allowIndexing = true,
   } = options;
 
@@ -160,19 +160,19 @@ export const renderApp = async (
     <link
       rel="apple-touch-icon"
       type="image/png"
-      href="${env.CDN_URL ?? ""}/images/icon-maskable-192.png"
+      href="${env.CDN_URL ?? ""}/images/logo-viphap.png"
       sizes="192x192"
     />
     <link
       rel="apple-touch-icon"
       type="image/png"
-      href="${env.CDN_URL ?? ""}/images/icon-maskable-512.png"
+      href="${env.CDN_URL ?? ""}/images/logo-viphap.png"
       sizes="512x512"
     />
     <link
       rel="apple-touch-icon"
       type="image/png"
-      href="${env.CDN_URL ?? ""}/images/icon-maskable-1024.png"
+      href="${env.CDN_URL ?? ""}/images/logo-viphap.png"
       sizes="1024x1024"
     />
     <link
